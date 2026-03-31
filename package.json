@@ -1,0 +1,20 @@
+{
+  "name": "@thesethrose/pi-minimax-provider",
+  "version": "1.0.0",
+  "description": "MiniMax provider extension for pi coding agent with correct OAuth token handling",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "license": "MIT",
+  "author": "TheSethRose",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheSethRose/pi-minimax-provider"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
